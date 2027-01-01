@@ -1,26 +1,6 @@
 function productPage(id){
  const p=products.find(x=>x.id===id);
- if(!p){location.hash='home';return}
+ if(!p){location.hash='catalog';return}
  const sport=sports.find(s=>s.id===p.sport);
- const names=['Алексей','Мария','Дмитрий'];
- const comments=[
-  'Материалы приятные на ощупь, детали собраны аккуратно. После нескольких использований заметного износа нет.',
-  'Выглядит как на фото. Детали хорошо подогнаны, пользоваться удобно.',
-  'Понравилась аккуратная отделка поверхности. Всё пришло в заводской упаковке.'
- ];
- const kit=p.name.startsWith('Лыжи')?'Пара лыж':p.name.startsWith('Мячи')?'Набор мячей':p.name;
- const sportDescription={
-  s0:'Инвентарь для спусков на горных лыжах',
-  s1:'Спортивный инвентарь для футбола',
-  s2:'Спортивный инвентарь для волейбола',
-  s3:'Спортивный инвентарь для баскетбола',
-  s4:'Спортивный инвентарь для гольфа',
-  s5:'Спортивный инвентарь для тенниса',
-  s6:'Спортивный инвентарь для велоспорта',
-  s7:'Спортивный инвентарь для плавания',
-  s8:'Спортивный инвентарь для хоккея',
-  s9:'Спортивный инвентарь для бадминтона'
- }[sport.id];
- app.innerHTML='<section class="section page"><div class="crumb"><a href="#home">Главная</a> / <a href="#sport/'+sport.id+'">'+sport.name+'</a> / '+p.name+'</div><div class="detail-layout"><div class="detail-photo"><img src="'+p.img+'" alt="'+p.name+'"></div><div class="detail-info"><span class="micro">'+sport.name+'</span><h1 class="page-title">'+p.name+'</h1><p class="product-meta">★ '+p.rating+' · '+p.reviews+' отзывов</p><p>'+sportDescription+'. Подходит для любительских тренировок.</p><div class="detail-spec"><p><b>Гарантия</b><br>12 месяцев. Условия приведены для примера.</p><p><b>Комплект</b><br>'+kit+', заводская упаковка.</p></div><div class="price">'+money(p.price)+'</div><button class="primary" data-add="'+p.id+'">В корзину +</button></div></div><section class="detail-reviews"><h2>Отзывы о товаре</h2><p>Отзывы вымышлены и приведены для примера.</p><div class="review-grid">'+names.map((n,i)=>'<article class="review"><span class="stars">★★★★★</span><h3>'+n+'</h3><p>'+comments[i]+'</p></article>').join('')+'</div></section></section>';
+ app.innerHTML='<section class="section page"><div class="crumb"><a href="#home">Главная</a> / <a href="#sport/'+sport.id+'">'+sport.name+'</a> / '+p.name+'</div><div class="detail-layout"><div class="detail-photo '+(p.id==='p9-1'?'light-item':'')+'"><img src="'+p.img+'" alt="'+p.name+' '+p.model+'"></div><div class="detail-info"><h1 class="page-title">'+p.name+' '+p.model+'</h1><p class="product-meta">'+ratingHTML(p)+'</p><div class="detail-spec"><p><b>Характеристики</b><br>'+p.spec+'</p>'+(p.size?'<p><b>Размеры</b><br>'+p.size+'</p>':'')+'<p><b>Гарантия</b><br>12 месяцев в рамках демонстрационного примера.</p><p><b>Комплект</b><br>'+p.name+', упаковка.</p></div><div class="price">'+money(p.price)+'</div><button class="primary" data-add="'+p.id+'">В корзину +</button></div></div><section class="detail-reviews"><h2>О выборе</h2><p>Перед покупкой сравните характеристики с другими товарами в категории «'+sport.name+'».</p><a class="primary" href="#sport/'+sport.id+'">Вернуться в категорию</a></section></section>';
 }
-
