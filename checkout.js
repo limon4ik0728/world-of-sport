@@ -4,7 +4,7 @@ function cartPage(){
 }
 function paymentPage(){
  if(!products.some(p=>cart[p.id]>0)){location.hash='cart';return}
- app.innerHTML='<section class="section page"><div class="crumb"><a href="#cart">Корзина</a> / Демооплата</div><div class="payment-box"><h1>Демооплата</h1><p><b>Напишите любые цифры.</b> Используйте только вымышленные данные. Деньги не списываются.</p><form id="demo-pay" autocomplete="off"><label>Номер тестовой карты<input name="demo-number" inputmode="numeric" pattern="[0-9 ]{16,19}" maxlength="19" placeholder="0000 0000 0000 0000" required></label><label>Срок действия<input name="demo-date" inputmode="numeric" pattern="[0-9]{4}" placeholder="0000" maxlength="4" required></label><label>Тестовый код<input name="demo-code" inputmode="numeric" pattern="[0-9]{3}" maxlength="3" placeholder="000" required></label><button class="primary" type="submit">Подтвердить демооплату</button></form></div></section>';
+ app.innerHTML='<section class="section page"><div class="crumb"><a href="#cart">Корзина</a> / Демооплата</div><div class="payment-box"><h1>Демооплата</h1><p><b>Напишите любые цифры.</b> Вводите вымышленные данные. Деньги не спишутся.</p><form id="demo-pay" autocomplete="off"><label>Номер тестовой карты<input name="demo-number" inputmode="numeric" pattern="[0-9 ]{16,19}" maxlength="19" placeholder="0000 0000 0000 0000" required></label><label>Срок действия<input name="demo-date" inputmode="numeric" pattern="[0-9]{4}" placeholder="0000" maxlength="4" required></label><label>Тестовый код<input name="demo-code" inputmode="numeric" pattern="[0-9]{3}" maxlength="3" placeholder="000" required></label><button class="primary" type="submit">Подтвердить демооплату</button></form></div></section>';
  const form=document.querySelector('#demo-pay');
  form.noValidate=true;
  const fields=[...form.querySelectorAll('input')];
@@ -35,7 +35,7 @@ function paymentPage(){
   form.reset();cart={};save();successPage();
  });
 }
-function successPage(){app.innerHTML='<section class="section page success"><div class="success-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 33l15 15 30-32"/></svg></div><h1 class="page-title">Успешно</h1><p>Демонстрационная оплата завершена.</p><a class="primary" href="#home">Продолжить</a></section>'}
+function successPage(){app.innerHTML='<section class="section page success"><div class="success-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 33l15 15 30-32"/></svg></div><h1 class="page-title">Успешно</h1><p>Тестовый заказ оформлен. Деньги не списаны.</p><a class="primary" href="#home">Продолжить</a></section>'}
 document.addEventListener('click',e=>{let b=e.target.closest('[data-qty]');if(!b)return;let k=b.dataset.qty;cart[k]=Math.max(0,(cart[k]||0)+Number(b.dataset.delta));if(!cart[k])delete cart[k];save();cartPage()});
 document.querySelector('#bag').onclick=()=>{location.hash='cart'};
 
