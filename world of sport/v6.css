@@ -1,0 +1,11 @@
+.product{background:#234875;color:#eef6ff;border-color:#416b9c}
+.product:hover,.product:focus-within{border-color:#83c9ff;box-shadow:0 0 0 2px #83c9ff44,0 12px 25px #08182e55}
+.product .product-meta{color:#c1d9f3}.product .stars{color:#9ed7ff}
+.payment-box{background:#234875;color:#eef6ff;border-color:#416b9c}
+.payment-box h1{color:#eef6ff}.payment-box p{color:#d2e4fa}
+.payment-box input{background:#18375e;color:#f2f8ff;border-color:#6089b8}
+.payment-box input::placeholder{color:#a6bfdc}
+.payment-box input:focus{outline:2px solid #8acbff;outline-offset:1px}
+.payment-box input[aria-invalid="true"]{border:2px solid #ff707b;outline:1px solid #ff707b}
+.field-error{display:block;color:#ff9ba3;font-size:13px;font-weight:600;margin-top:5px}
+.field-error[hidden]{display:none}
