@@ -32,3 +32,17 @@ header{background:var(--shop-bg);border-bottom:1px solid var(--shop-line)}
 @media(min-width:851px){header #menu{display:none}}
 .rating-value{color:var(--shop-accent);font-weight:700}
 .shop-footer-links{display:flex;gap:16px;flex-wrap:wrap}
+.shop-featured{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.shop-featured .sport-row{height:250px;min-height:0;border-radius:12px;padding:20px;gap:12px}
+.shop-featured .row-link{margin:0;padding:10px 0 0}
+.shop-products .products{align-items:stretch}
+.shop-products .product{display:flex;flex-direction:column;min-width:0}
+.shop-products .product h3{min-height:2.6em}
+.shop-products .product .sport-art{height:210px}
+.shop-products .product .sport-art img{width:100%;height:100%;object-fit:contain;object-position:center}
+.shop-products .product .primary{margin-top:auto}
+.section.info-content{max-width:1536px;margin:0 auto}
+.info-content p,.info-content ul,.info-content .review-grid{max-width:780px}
+.info-content .info-note{max-width:780px}
+@media(max-width:850px){.shop-featured{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.shop-featured{grid-template-columns:1fr}.shop-featured .sport-row{height:200px;min-height:0}}
