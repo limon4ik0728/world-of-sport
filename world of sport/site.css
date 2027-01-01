@@ -1,0 +1,180 @@
+/* Hallmark · redesign · editorial sports retail · v2 */
+/* Critique: quieter surfaces and clear product photography. */
+:root{--tone-1:#102448;--tone-2:#f2f6fc;--tone-3:#e1e9f4;--tone-4:#1760e5;--tone-5:#73839c;--tone-6:#e8f0ff;--tone-7:#d5e2f5;--tone-8:#124cba;--tone-9:#123d76;--tone-10:rgba(8,35,78,.93);--tone-11:rgba(12,48,100,.66);--tone-12:#c7e4ff;--tone-13:#85c3ff;--tone-14:#e0edff;--tone-15:#2169ed;--tone-16:#06377845;--tone-17:#1255ce;--tone-18:#e4f2ff;--tone-19:#2464d7;--tone-20:#657793;--tone-21:#dce7f6;--tone-22:#224e9b18;--tone-23:#edf4ff;--tone-24:#e5efff;--tone-25:#34527c;--tone-26:#526a8e;--tone-27:#0d397b;--tone-28:#2475ee;--tone-29:#e2edff;--tone-30:#f1f6ff;--tone-31:#ccdbee;--tone-32:#0d234d66;--tone-33:#0e2b5030;--tone-34:#e0e9f5;--tone-35:#3265b3;--tone-36:#102c57;--tone-37:#0c316bd9;--tone-38:#0c316b55;--tone-39:rgba(8,35,78,.86);--tone-40:rgba(12,48,100,.42);--tone-41:#627591;--tone-42:#10264bea;--tone-43:#10264b22;--tone-44:#435675;--tone-45:#667a99;--tone-46:#fff;--tone-47:#1a4d8b0d;--tone-48:#c5e8ff;--tone-49:#effaff;--tone-50:#b4d9ff;--tone-51:#dcefff;--tone-52:#164b91;--tone-53:#c6d8ee;--tone-54:#23af69;--tone-55:#70caff;--tone-56:#3181ed;--tone-57:#eabf35;--tone-58:#f18a30;--tone-59:#36ab68;--tone-60:#b4bd32;--tone-61:#7867dc;--tone-62:#28baca;--tone-63:#5687c7;--tone-64:#e56b9b;--tone-65:#e8eff9;--tone-66:#142747;--tone-67:#132d53;--tone-68:#335784;--tone-69:#a7c5ed;--tone-70:#8ac8ff;--tone-71:#50729e;--tone-72:#d3eaff;--tone-73:#28548e;--tone-74:#496385;--tone-75:#183c70;--tone-76:#8aaddb;--tone-77:rgba(10,31,62,.91);--tone-78:rgba(14,39,75,.62);--tone-79:rgba(12,33,66,.24);--tone-80:#112c5266;--tone-81:#204a8033;--tone-82:#e3efff;--tone-83:#b9d6f5;--tone-84:#e6f3ff20;--tone-85:#f8fbff;--tone-86:#c6d8ed;--tone-87:#579af0;--tone-88:#579af033;--tone-89:#254e8620;--tone-90:#eaf2fc;--tone-91:#168654;--tone-92:#214d86;--tone-93:#f7fbff;--tone-94:#142c50;--tone-95:#10294ee8;--tone-96:#10294e88;--tone-97:#101f39;--tone-98:#e7f1ff;--tone-99:#142b4d;--tone-100:#afc6e4;--tone-101:#91c7ff;--tone-102:#172f52;--tone-103:#c3d9f5;--tone-104:#42648d;--tone-105:rgba(8,24,49,.97);--tone-106:rgba(10,31,60,.68);--tone-107:rgba(12,33,66,.08);--tone-108:#82caff;--tone-109:#173052;--tone-110:#8acbff;--tone-111:#123963;--tone-112:#28548a;--tone-113:#f0f7ff;--tone-114:#416fa8;--tone-115:#3b69a1;--tone-116:#83c6ff;--tone-117:#b9e5ff;--tone-118:#79b9f4;--tone-119:#163d6d;--tone-120:#5c82b4;--tone-121:#2675e8;--tone-122:#203b61;--tone-123:#e5f1ff;--tone-124:#43658e;--tone-125:#234875;--tone-126:#eef6ff;--tone-127:#416b9c;--tone-128:#83c9ff;--tone-129:#83c9ff44;--tone-130:#08182e55;--tone-131:#c1d9f3;--tone-132:#9ed7ff;--tone-133:#d2e4fa;--tone-134:#18375e;--tone-135:#f2f8ff;--tone-136:#6089b8;--tone-137:#a6bfdc;--tone-138:#ff707b;--tone-139:#ff9ba3;--tone-140:#eaf4ff;--tone-141:#d5e8ff;--tone-142:#365780;--tone-143:#5276a3;--tone-144:#111e31;--tone-145:#1a2c45;--tone-146:#203550;--tone-147:#344b68;--tone-148:#f1f4f8;--tone-149:#b4c3d6;--tone-150:#69adff;--tone-151:#2871e5;--tone-152:#195fc9;--tone-153:#f5f7fa;--tone-154:#17283f;--tone-155:#a9d8ff;--tone-156:#ff8290;--tone-157:#239b63;--tone-158:rgba(17,30,49,.92);--tone-159:rgba(17,30,49,.61);--tone-160:white;--tone-161:black;}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--tone-1);background:var(--tone-2);font-family:var(--font)}button,a{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}header{height:76px;background:var(--tone-160);display:flex;align-items:center;justify-content:space-between;padding:0 6%;position:relative;z-index:2;border-bottom:1px solid var(--tone-3)}.brand,.header-right{display:flex;align-items:center;gap:12px}.brand{font-size:21px;font-weight:850;letter-spacing:-1px}.brand b{color:var(--tone-4)}.mark{background:var(--tone-4);color:var(--tone-160);width:38px;height:38px;display:grid;place-items:center;border-radius:12px;font-size:34px;line-height:1;transform:rotate(-12deg)}.header-right{gap:20px}.tag,.eyebrow,.index,.micro{font-size:11px;font-weight:750;letter-spacing:0}.tag{color:var(--tone-5)}button{border:0;background:none;color:inherit}#bag{font-size:14px;font-weight:650}#count{background:var(--tone-6);color:var(--tone-4);border-radius:20px;padding:4px 8px}#menu{width:44px;height:44px;border:1px solid var(--tone-7);border-radius:13px;display:grid;align-content:center;justify-items:center;gap:5px}#menu i{height:2px;width:20px;background:var(--tone-8);border-radius:3px}#menu i:last-child{width:14px;margin-left:6px}.hero{position:relative;min-height:510px;height: min(65vw,650px);background:var(--tone-9) url('ski.svg') center center/cover no-repeat;display:flex;align-items:center;overflow:hidden;color:var(--tone-160)}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--tone-10),var(--tone-11) 36%,transparent 72%)}.hero-content{position:relative;margin-left:7%;max-width:570px;padding:48px 0}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--tone-12)}.eyebrow:before{content:"";width:24px;height:2px;background:var(--tone-13)}.hero h1{font-size:clamp(48px,6.6vw,104px);line-height:.98;letter-spacing:-.065em;margin:24px 0;font-weight:850}.hero p{font-size:clamp(16px,1.5vw,21px);line-height:1.55;color:var(--tone-14);max-width:440px}.primary{display:inline-flex;align-items:center;gap:22px;background:var(--tone-15);color:var(--tone-160);border-radius:12px;padding:16px 21px;font-weight:700;margin-top:16px;box-shadow:0 8px 24px var(--tone-16)}.primary:hover{background:var(--tone-17)}.hero-bottom{position:absolute;bottom:22px;right:6%;font-size:11px;letter-spacing:0;color:var(--tone-18)}.section{padding:64px 6% 72px;max-width:1600px;margin:auto}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:26px}.micro,.index{color:var(--tone-19)}.section h2,.page-title{font-size:clamp(34px,4.2vw,64px);letter-spacing:-.055em;line-height:1.06;margin:9px 0}.section-head p{color:var(--tone-20);margin:0;max-width:300px;line-height:1.5}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.sport{position:relative;isolation:isolate;overflow:hidden;background:var(--tone-160);border:1px solid var(--tone-21);border-radius:20px;min-height:245px;padding:19px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .25s;cursor:pointer}.sport:hover{transform:translateY(-5px);box-shadow:0 14px 30px var(--tone-22)}.sport:before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;background:radial-gradient(circle at var(--x,50%) var(--y,50%),transparent 23px,transparent 29px,var(--tone-15) 30px,transparent 32px);pointer-events:none}.sport:after{content:"";position:absolute;inset:0;z-index:-1;opacity:0;background-image:radial-gradient(var(--tone-15) 1.6px,transparent 2px);background-size:8px 8px;mask-image:radial-gradient(circle 66px at var(--x,50%) var(--y,50%),transparent 25px,var(--tone-161) 30px,transparent 64px);pointer-events:none}.sport:hover:after{opacity:1}.sport-art{height:125px;display:grid;place-items:center;pointer-events:none}.sport-art svg{width:135px;height:115px;transition:transform .3s}.sport:hover .sport-art svg{transform:scale(1.06) rotate(-3deg)}.sport-foot{display:flex;align-items:center;justify-content:space-between;gap:4px}.sport h3{margin:5px 0;font-size:clamp(17px,1.65vw,26px);letter-spacing:-.04em}.arrow{width:32px;height:32px;border-radius:50%;background:var(--tone-23);color:var(--tone-4);display:grid;place-items:center}.strip{background:var(--tone-24);padding:20px 6%;display:flex;justify-content:space-between;gap:12px;color:var(--tone-25);font-size:14px}.page{min-height:65vh}.crumb{color:var(--tone-26);font-size:14px;margin-bottom:22px}.category-banner{background:linear-gradient(120deg,var(--tone-27),var(--tone-28));color:var(--tone-160);border-radius:24px;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:20px}.category-banner svg{width:150px;height:135px}.category-banner p{max-width:600px;line-height:1.6;color:var(--tone-29)}.products{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.product{background:var(--tone-160);border:1px solid var(--tone-21);border-radius:18px;padding:20px}.product .sport-art{background:var(--tone-30);border-radius:12px;height:145px}.product h3{margin-bottom:8px}.price{font-weight:750;font-size:22px}.product button{width:100%;margin-top:14px;justify-content:center}.filters{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}.filters input,.filters select{padding:12px;border:1px solid var(--tone-31);border-radius:10px;background:var(--tone-160);color:var(--tone-1);font:inherit}#overlay{position:fixed;inset:0;background:var(--tone-32);z-index:5}#overlay[hidden]{display:none}aside{margin-left:auto;background:var(--tone-160);width:min(410px,100%);height:100%;padding:28px;overflow:auto;box-shadow:-10px 0 35px var(--tone-33)}#close{float:right;font-size:30px;line-height:1}.panel-link,details{display:block;padding:15px 0;border-bottom:1px solid var(--tone-34);font-weight:650}summary{cursor:pointer}.sub{display:block;padding:10px 12px;color:var(--tone-35)}.cart-row{padding:14px 0;border-bottom:1px solid var(--tone-21)}.qty{display:flex;align-items:center;gap:12px}.qty button{background:var(--tone-6);border-radius:8px;padding:5px 12px}footer{background:var(--tone-36);color:var(--tone-24);padding:26px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;font-size:13px}footer .brand{font-size:16px}@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.hero{background-position:60% center}.products{grid-template-columns:repeat(2,1fr)}.tag{display:none}}@media(max-width:520px){header{height:64px;padding:0 4%}.brand{font-size:17px}.header-right{gap:7px}.hero{min-height:490px;background-position:65% center}.hero:before{background:linear-gradient(90deg,var(--tone-37),var(--tone-38))}.hero-content{margin:0 6%}.section{padding:38px 4%}.section-head{display:block}.grid{gap:9px}.sport{min-height:185px;padding:12px}.sport-art{height:90px}.sport-art svg{width:95px;height:85px}.arrow{width:25px;height:25px}.products{grid-template-columns:1fr}.strip,footer{flex-wrap:wrap}.category-banner svg{width:70px}.hero-bottom{display:none}}
+
+.hero{background-image:url('photos/hero.jpg');background-position:center 49%;height:min(45vw,610px);min-height:440px}
+.hero:before{background:linear-gradient(90deg,var(--tone-39),var(--tone-40) 36%,transparent 68%)}
+.sport{min-height:245px;padding:14px;gap:8px}.sport .sport-art{height:150px}.sport-art img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .3s}.sport:hover .sport-art img{transform:scale(1.05)}
+.product .sport-art{height:190px;padding:12px}.product .sport-art img{object-fit:contain}.product-meta{color:var(--tone-41);font-size:13px;margin:6px 0 12px}.stars{color:var(--tone-15)}
+.category-banner{min-height:210px;background:linear-gradient(120deg,var(--tone-27),var(--tone-28)) center/cover}.category-banner.photo-banner{background-image:linear-gradient(90deg,var(--tone-42),var(--tone-43) 70%),url('photos/collection.jpg');background-position:center}
+.category-banner img{width:145px;height:130px;object-fit:contain;border-radius:12px;background:var(--tone-160);padding:8px}
+.review-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.review{background:var(--tone-160);border:1px solid var(--tone-21);border-radius:18px;padding:22px;line-height:1.55}.review p{color:var(--tone-44)}.review small{color:var(--tone-45)}
+@media(max-width:850px){.hero{background-position:58% center}.sport .sport-art{height:125px}}
+@media(max-width:520px){.hero{min-height:440px;background-position:60% center}.hero:before{background:linear-gradient(90deg,var(--tone-37),var(--tone-38))}.sport .sport-art{height:105px}.review-grid{grid-template-columns:1fr}.category-banner img{width:75px;height:75px}}
+
+.sport:before,.sport:after{display:none!important}
+.sport{border:1px solid var(--tone-21);transition:border-color .25s,transform .25s}
+.sport:hover,.sport:focus-visible{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent),0 0 22px color-mix(in srgb,var(--accent) 45%,transparent);transform:translateY(-4px)}
+.product{display:flex;flex-direction:column;min-width:0;overflow:hidden}
+.product .sport-art{width:100%;height:190px;overflow:hidden;flex:none}
+.product .sport-art img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;mix-blend-mode:normal}
+.product .primary{margin-top:auto;box-shadow:none}.product .price{margin-bottom:14px}
+.cart-layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(240px,.75fr);gap:24px;align-items:start}
+.cart-item{border:1px solid var(--tone-160);background:var(--tone-46);border-radius:20px;overflow:hidden;margin:0 0 14px;box-shadow:0 4px 15px var(--tone-47)}
+.cart-body{display:flex;align-items:center;gap:18px;padding:16px}.cart-body img{width:95px;height:85px;object-fit:contain;background:var(--tone-30);border-radius:12px}
+.ice-strip{background:linear-gradient(110deg,var(--tone-48),var(--tone-49) 38%,var(--tone-50) 72%,var(--tone-51));padding:10px 18px;display:flex;justify-content:space-between;align-items:center;font-weight:750;color:var(--tone-52)}
+.summary,.payment-box{background:var(--tone-160);border:1px solid var(--tone-21);border-radius:20px;padding:24px}.summary{position:sticky;top:16px}.summary-line{display:flex;justify-content:space-between;gap:12px;margin:14px 0}.summary .primary{width:100%;justify-content:center}
+.payment-box{max-width:520px;margin:20px auto}.payment-box label{display:block;margin:15px 0;font-weight:650}.payment-box input{display:block;width:100%;padding:13px;border:1px solid var(--tone-53);border-radius:10px;margin-top:6px;font:inherit}.payment-box .primary{width:100%;justify-content:center}
+.success{text-align:center;padding:45px 10px}.success-icon{width:100px;height:100px;margin:auto;background:var(--tone-54);border-radius:50%;display:grid;place-items:center;animation:pop .35s ease-out}.success-icon svg{width:62px;height:62px;overflow:visible}.success-icon path{fill:none;stroke:var(--tone-160);stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:70;stroke-dashoffset:70;animation:draw .55s .2s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes pop{from{transform:scale(.7);opacity:.3}to{transform:scale(1);opacity:1}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media(max-width:720px){.cart-layout{grid-template-columns:1fr}.summary{position:static}.cart-body img{width:70px;height:65px}}
+.grid .sport:nth-child(1){--accent:var(--tone-55)}.grid .sport:nth-child(2){--accent:var(--tone-56)}.grid .sport:nth-child(3){--accent:var(--tone-57)}.grid .sport:nth-child(4){--accent:var(--tone-58)}.grid .sport:nth-child(5){--accent:var(--tone-59)}.grid .sport:nth-child(6){--accent:var(--tone-60)}.grid .sport:nth-child(7){--accent:var(--tone-61)}.grid .sport:nth-child(8){--accent:var(--tone-62)}.grid .sport:nth-child(9){--accent:var(--tone-63)}.grid .sport:nth-child(10){--accent:var(--tone-64)}
+.success-icon{overflow:hidden}.success-icon path{animation:fly .25s ease-out both,draw .55s .25s ease-out forwards}
+@keyframes fly{from{transform:translateX(-55px);opacity:0;stroke-dashoffset:40}to{transform:translateX(0);opacity:1;stroke-dashoffset:40}}
+
+body{background:var(--tone-65);color:var(--tone-66)}
+header{background:var(--tone-67);color:var(--tone-30);border-bottom:1px solid var(--tone-68)}
+header .tag{color:var(--tone-69)}header .brand b{color:var(--tone-70)}#menu{border-color:var(--tone-71)}#menu i{background:var(--tone-72)}#bag span{background:var(--tone-73);color:var(--tone-160)}
+.section{background:transparent}.section-head p{color:var(--tone-74)}
+.sports-list{display:flex;flex-direction:column;gap:18px}
+.sport-row{position:relative;isolation:isolate;overflow:hidden;min-height:255px;border-radius:22px;background:var(--tone-75);color:var(--tone-160);display:flex;align-items:end;justify-content:space-between;gap:24px;padding:30px 34px;border:1px solid var(--tone-76);transition:transform .25s}
+.sport-row:before{content:"";position:absolute;inset:0;z-index:-2;background:var(--scene) center 52%/cover no-repeat;transition:transform .5s}
+.sport-row:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--tone-77),var(--tone-78) 48%,var(--tone-79)),linear-gradient(0deg,var(--tone-80),transparent 70%)}
+.sport-row:hover{transform:translateY(-3px);box-shadow:0 10px 24px var(--tone-81)}
+.sport-row h3{font-size:clamp(28px,3.8vw,52px);letter-spacing:-.05em;margin:0 0 8px;line-height:1.05}
+.sport-row p{font-size:clamp(15px,1.35vw,19px);line-height:1.5;color:var(--tone-82);max-width:680px;margin:0}
+.row-link{flex:none;border:1px solid var(--tone-83);background:var(--tone-84);backdrop-filter:blur(8px);padding:13px 18px;border-radius:30px;font-weight:700;white-space:nowrap}.row-link:hover{background:var(--tone-15)}
+.products{gap:20px}.product{background:var(--tone-85);border:1px solid var(--tone-86);transition:transform .22s,box-shadow .22s,border-color .22s;overflow:visible}
+.product:hover,.product:focus-within{transform:translateY(-5px);border-color:var(--tone-87);box-shadow:0 0 0 2px var(--tone-88),0 12px 25px var(--tone-89)}
+.product .sport-art{position:relative;display:block;flex:none;height:clamp(165px,19vw,250px);overflow:hidden;background:var(--tone-90);border-radius:13px}
+.product .sport-art img{position:absolute;inset:0;width:100%;height:100%;max-width:100%;max-height:100%;padding:12px;object-fit:contain;object-position:center;mix-blend-mode:normal}
+.product h3{line-height:1.3}.product .primary.added{background:var(--tone-91)}
+.category-banner{background-color:var(--tone-92)}.summary,.payment-box,.review,.cart-item{background:var(--tone-93)}
+footer{background:var(--tone-94)}
+@media(max-width:650px){.sport-row{min-height:235px;display:block;padding:22px}.row-link{display:inline-flex;margin-top:18px}.sport-row:after{background:linear-gradient(90deg,var(--tone-95),var(--tone-96))}.product .sport-art{height:200px}}
+
+body{background:var(--tone-97);color:var(--tone-98)}
+header,footer{background:var(--tone-99);color:var(--tone-98)}
+.section h2,.page-title{color:var(--tone-98)}.section-head p,.crumb{color:var(--tone-100)}.micro{color:var(--tone-101)}
+.strip{background:var(--tone-102);color:var(--tone-103)}
+.sports-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.sport-row{min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:14px;padding:26px;border:1px solid var(--tone-104);cursor:pointer;text-decoration:none}
+.sport-row:after{background:linear-gradient(0deg,var(--tone-105),var(--tone-106) 48%,var(--tone-107) 90%)}
+.sport-row h3{font-size:clamp(28px,3vw,46px)}.sport-row p{font-size:16px}
+.row-link{font-size:14px;padding:10px 15px}
+.sport-row:focus-visible{outline:3px solid var(--tone-108);outline-offset:3px}
+.product,.review,.payment-box,.summary{color:var(--tone-109)}
+.summary h2,.payment-box h1{color:var(--tone-109)}
+.product .sport-art{background:var(--tone-46)}
+.product .sport-art img{padding:15px;object-fit:contain}
+.product .primary.added{background:var(--tone-110);color:var(--tone-111)}
+.cart-item,.summary{background:var(--tone-112);color:var(--tone-113);border-color:var(--tone-114)}
+.cart-body img{background:var(--tone-46)}.cart-body h3,.summary h2{color:var(--tone-113)}
+.cart-item .qty button{background:var(--tone-115);color:var(--tone-46)}
+.ice-strip{background:linear-gradient(110deg,var(--tone-116),var(--tone-117) 45%,var(--tone-118));color:var(--tone-119)}
+.summary{border:1px solid var(--tone-114)}.summary hr{border:0;border-top:1px solid var(--tone-120)}
+.summary .primary{background:var(--tone-121)}.review p{color:var(--tone-44)}
+.filters input,.filters select{background:var(--tone-122);color:var(--tone-123);border-color:var(--tone-124)}
+@media(max-width:760px){.sports-list{grid-template-columns:1fr;gap:14px}.sport-row{min-height:260px;padding:22px}}
+
+.product{background:var(--tone-125);color:var(--tone-126);border-color:var(--tone-127)}
+.product:hover,.product:focus-within{border-color:var(--tone-128);box-shadow:0 0 0 2px var(--tone-129),0 12px 25px var(--tone-130)}
+.product .product-meta{color:var(--tone-131)}.product .stars{color:var(--tone-132)}
+.payment-box{background:var(--tone-125);color:var(--tone-126);border-color:var(--tone-127)}
+.payment-box h1{color:var(--tone-126)}.payment-box p{color:var(--tone-133)}
+.payment-box input{background:var(--tone-134);color:var(--tone-135);border-color:var(--tone-136)}
+.payment-box input::placeholder{color:var(--tone-137)}
+.payment-box input:focus{outline:2px solid var(--tone-110);outline-offset:1px}
+.payment-box input[aria-invalid="true"]{border:1px solid var(--tone-138);outline:1px solid var(--tone-138)}
+.field-error{display:block;color:var(--tone-139);font-size:13px;font-weight:600;margin-top:5px}
+.field-error[hidden]{display:none}
+
+#overlay aside{background:var(--tone-94);color:var(--tone-140);border-left:1px solid var(--tone-127)}
+#overlay aside .sub,#overlay aside .panel-link{color:var(--tone-141);border-color:var(--tone-142)}
+#overlay aside .sub:hover,#overlay aside .panel-link:hover,#overlay aside summary:hover{color:var(--tone-110)}
+#close{color:var(--tone-141)}
+.product{position:relative}
+.product-link{color:inherit}
+.product-link:after{content:"";position:absolute;inset:0;border-radius:18px}
+.product .primary{position:relative;z-index:1}
+.detail-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.detail-photo,.detail-info{background:var(--tone-125);color:var(--tone-126);border:1px solid var(--tone-127);border-radius:20px;padding:24px}
+.detail-photo{background:var(--tone-46);display:grid;place-items:center;min-height:320px}
+.detail-photo img{width:100%;height:340px;object-fit:contain}
+.detail-info .page-title{font-size:clamp(30px,4vw,55px)}.detail-info p{line-height:1.55}
+.detail-spec{border-top:1px solid var(--tone-143);border-bottom:1px solid var(--tone-143);margin:18px 0}
+.detail-reviews{margin-top:42px}.detail-reviews .review{background:var(--tone-125);color:var(--tone-126);border-color:var(--tone-127)}.detail-reviews .review p{color:var(--tone-133)}
+@media(max-width:720px){.detail-layout{grid-template-columns:1fr}.detail-photo img{height:240px}}
+
+/* Hallmark · redesign · editorial sports retail · v2 */
+/* Critique: quieter surfaces, clearer photography, fewer competing accents. */
+:root{
+ --canvas:var(--tone-144);--surface:var(--tone-145);--surface-raised:var(--tone-146);--line:var(--tone-147);
+ --ink:var(--tone-148);--muted:var(--tone-149);--accent:var(--tone-150);--action:var(--tone-151);
+ --action-hover:var(--tone-152);--paper:var(--tone-153);--dark-ink:var(--tone-154);--ice:var(--tone-155);
+ --danger:var(--tone-156);--success:var(--tone-157);--white:var(--tone-46);
+ --font:"Segoe UI",Arial,sans-serif;--display:"Arial Narrow","Segoe UI",Arial,sans-serif;
+}
+html,body{overflow-x:clip}
+body{background:var(--canvas);color:var(--ink);font-family:var(--font)}
+header,footer,.section,.hero-content{max-width:none}
+header{height:72px;padding:0 max(5%,calc((100% - 1440px)/2));background:var(--canvas);border-bottom:1px solid var(--line)}
+.brand{font-family:var(--font);font-size:23px;letter-spacing:-.055em;font-weight:700;gap:10px}
+.brand b,header .brand b{color:var(--ink)}
+.mark{width:37px;height:37px;border-radius:4px;transform:none;background:var(--action);color:var(--white);font-size:0}
+.mark svg{width:27px;height:27px}
+.desktop-nav{display:flex;align-items:center;gap:24px;color:var(--muted);font-size:15px}
+.desktop-nav a:hover,.crumb a:hover{color:var(--ink)}
+.header-right{gap:14px}
+#bag,#menu{border:1px solid var(--line);border-radius:5px;height:40px;color:var(--ink)}
+#bag{padding:0 12px;font-weight:600}#count,#bag span{background:var(--surface-raised);color:var(--ice);border-radius:3px}
+#menu{width:40px}#menu i{background:var(--muted)}
+.hero{height:clamp(390px,36vw,540px);min-height:0;background-position:center 48%;border-bottom:1px solid var(--line)}
+.hero:before{background:linear-gradient(90deg,var(--tone-158),var(--tone-159) 38%,transparent 73%)}
+.hero-content{margin-left:max(5%,calc((100% - 1440px)/2));max-width:570px;padding:28px 0}
+.hero h1{font-family:var(--font);font-size:clamp(54px,7vw,106px);letter-spacing:-.065em;line-height:.98;margin:0 0 16px;color:var(--white);overflow-wrap:break-word}
+.hero p{color:var(--ink);font-size:clamp(17px,1.5vw,21px);line-height:1.45;max-width:420px;margin:0 0 20px}
+.hero .eyebrow,.section-head .micro,.hero-bottom{display:none}
+.primary,.summary .primary{background:var(--action);color:var(--white);border-radius:5px;box-shadow:none;padding:14px 19px;font-weight:600}
+.primary:hover,.summary .primary:hover{background:var(--action-hover)}
+.section{max-width:1536px;padding:48px 5% 64px;margin:auto}
+.section-head{align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:22px}
+.section h2,.page-title{font-family:var(--font);font-weight:700;letter-spacing:-.045em;overflow-wrap:break-word;min-width:0}
+.section h2{font-size:clamp(32px,3.8vw,56px);margin:0;color:var(--ink)}
+.section-head p,.crumb{color:var(--muted);font-size:15px}
+.sports-list{gap:22px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.sport-row{display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;min-height:0;padding:0 22px 18px;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:7px;transform:none}
+.sport-row:before{position:relative;inset:auto;z-index:auto;display:block;width:calc(100% + 44px);height:clamp(150px,15vw,230px);margin:0 -22px 8px;flex:none;background-position:center}
+.sport-row:after{display:none}
+.sport-row:hover{transform:none;box-shadow:none;border-color:var(--accent)}
+.sport-row h3{font-size:clamp(25px,2.4vw,36px);letter-spacing:-.035em;margin:0 0 5px}
+.sport-row p{font-size:16px;line-height:1.45;color:var(--muted);margin:0}
+.row-link{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:10px 0 0;width:100%;color:var(--ice);font-size:15px;backdrop-filter:none}
+.strip,footer{background:var(--surface);color:var(--muted);border-top:1px solid var(--line)}
+footer{padding:22px 5%}footer .brand{color:var(--ink)}
+.category-banner{border:1px solid var(--line);border-radius:7px;background-color:var(--surface-raised);background-image:none}
+.category-banner.photo-banner{background-image:linear-gradient(90deg,var(--canvas),transparent),url('photos/collection.jpg')}
+.category-banner .micro{display:none}.category-banner p{color:var(--ink)}
+.category-banner img{border-radius:5px}
+.product,.payment-box,.review,.summary,.cart-item,.detail-info{background:var(--surface-raised);color:var(--ink);border:1px solid var(--line);border-radius:7px}
+.product{padding:16px;box-shadow:none}
+.product:hover,.product:focus-within{transform:translateY(-3px);border-color:var(--accent);box-shadow:none}
+.product .sport-art,.detail-photo{background:var(--paper);border-radius:4px}
+.product h3{font-size:20px;margin:12px 0 4px}
+.product .product-meta,.detail-reviews .review p,.payment-box p{color:var(--muted)}
+.product .primary.added{background:var(--ice);color:var(--dark-ink)}
+.product .price{margin:8px 0 14px}
+.summary h2,.payment-box h1,.cart-body h3,.detail-info .page-title{color:var(--ink)}
+.ice-strip{background:var(--surface);color:var(--ice);border-top:1px solid var(--line)}
+.detail-reviews .review{background:var(--surface);border-color:var(--line)}
+.payment-box input,.filters input,.filters select{background:var(--canvas);color:var(--ink);border:1px solid var(--line);border-radius:4px}
+.payment-box input[aria-invalid="true"]{border-color:var(--danger);outline-color:var(--danger)}
+.field-error{color:var(--danger)}
+#overlay aside{background:var(--surface);color:var(--ink);border-color:var(--line)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:850px){.desktop-nav{display:none}.sports-list{gap:14px}}
+@media(max-width:650px){header{height:62px;padding:0 4%}.brand{font-size:19px}.hero{height:390px;background-position:60% center}.hero-content{margin:0 5%}.section{padding:34px 4% 42px}.section-head{display:block}.sports-list{grid-template-columns:1fr}.sport-row{display:flex;min-height:0}.sport-row:before{height:160px}.row-link{margin:0}.hero:before{background:linear-gradient(90deg,var(--canvas),transparent)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+

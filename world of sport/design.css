@@ -1,0 +1,69 @@
+/* Hallmark · redesign · editorial sports retail · v2 */
+/* Critique: quieter surfaces, clearer photography, fewer competing accents. */
+:root{
+ --canvas:#111e31;--surface:#1a2c45;--surface-raised:#203550;--line:#344b68;
+ --ink:#f1f4f8;--muted:#b4c3d6;--accent:#69adff;--action:#2871e5;
+ --action-hover:#195fc9;--paper:#f5f7fa;--dark-ink:#17283f;--ice:#a9d8ff;
+ --danger:#ff8290;--success:#239b63;--white:#fff;
+ --font:"Segoe UI",Arial,sans-serif;--display:"Arial Narrow","Segoe UI",Arial,sans-serif;
+}
+html,body{overflow-x:clip}
+body{background:var(--canvas);color:var(--ink);font-family:var(--font)}
+header,footer,.section,.hero-content{max-width:none}
+header{height:72px;padding:0 max(5%,calc((100% - 1440px)/2));background:var(--canvas);border-bottom:1px solid var(--line)}
+.brand{font-family:var(--display);font-size:23px;letter-spacing:-.055em;font-weight:700;gap:10px}
+.brand b,header .brand b{color:var(--ink)}
+.mark{width:37px;height:37px;border-radius:4px;transform:none;background:var(--action);color:var(--white);font-size:0}
+.mark svg{width:27px;height:27px}
+.desktop-nav{display:flex;align-items:center;gap:24px;color:var(--muted);font-size:15px}
+.desktop-nav a:hover,.crumb a:hover{color:var(--ink)}
+.header-right{gap:14px}
+#bag,#menu{border:1px solid var(--line);border-radius:5px;height:40px;color:var(--ink)}
+#bag{padding:0 12px;font-weight:600}#count,#bag span{background:var(--surface-raised);color:var(--ice);border-radius:3px}
+#menu{width:40px}#menu i{background:var(--muted)}
+.hero{height:clamp(390px,36vw,540px);min-height:0;background-position:center 48%;border-bottom:1px solid var(--line)}
+.hero:before{background:linear-gradient(90deg,rgba(17,30,49,.92),rgba(17,30,49,.61) 38%,transparent 73%)}
+.hero-content{margin-left:max(5%,calc((100% - 1440px)/2));max-width:570px;padding:28px 0}
+.hero h1{font-family:var(--display);font-size:clamp(54px,7vw,106px);letter-spacing:-.065em;line-height:.98;margin:0 0 16px;color:var(--white);overflow-wrap:break-word}
+.hero p{color:var(--ink);font-size:clamp(17px,1.5vw,21px);line-height:1.45;max-width:420px;margin:0 0 20px}
+.hero .eyebrow,.section-head .micro,.hero-bottom{display:none}
+.primary,.summary .primary{background:var(--action);color:var(--white);border-radius:5px;box-shadow:none;padding:14px 19px;font-weight:600}
+.primary:hover,.summary .primary:hover{background:var(--action-hover)}
+.section{max-width:1536px;padding:48px 5% 64px;margin:auto}
+.section-head{align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:22px}
+.section h2,.page-title{font-family:var(--display);font-weight:700;letter-spacing:-.045em;overflow-wrap:break-word;min-width:0}
+.section h2{font-size:clamp(32px,3.8vw,56px);margin:0;color:var(--ink)}
+.section-head p,.crumb{color:var(--muted);font-size:15px}
+.sports-list{gap:22px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.sport-row{display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;min-height:0;padding:0 22px 18px;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:7px;transform:none}
+.sport-row:before{position:relative;inset:auto;z-index:auto;display:block;width:calc(100% + 44px);height:clamp(150px,15vw,230px);margin:0 -22px 8px;flex:none;background-position:center}
+.sport-row:after{display:none}
+.sport-row:hover{transform:none;box-shadow:none;border-color:var(--accent)}
+.sport-row h3{font-size:clamp(25px,2.4vw,36px);letter-spacing:-.035em;margin:0 0 5px}
+.sport-row p{font-size:16px;line-height:1.45;color:var(--muted);margin:0}
+.row-link{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:10px 0 0;width:100%;color:var(--ice);font-size:15px;backdrop-filter:none}
+.strip,footer{background:var(--surface);color:var(--muted);border-top:1px solid var(--line)}
+footer{padding:22px 5%}footer .brand{color:var(--ink)}
+.category-banner{border:1px solid var(--line);border-radius:7px;background-color:var(--surface-raised);background-image:none}
+.category-banner.photo-banner{background-image:linear-gradient(90deg,var(--canvas),transparent),url('photos/collection.jpg')}
+.category-banner .micro{display:none}.category-banner p{color:var(--ink)}
+.category-banner img{border-radius:5px}
+.product,.payment-box,.review,.summary,.cart-item,.detail-info{background:var(--surface-raised);color:var(--ink);border:1px solid var(--line);border-radius:7px}
+.product{padding:16px;box-shadow:none}
+.product:hover,.product:focus-within{transform:translateY(-3px);border-color:var(--accent);box-shadow:none}
+.product .sport-art,.detail-photo{background:var(--paper);border-radius:4px}
+.product h3{font-size:20px;margin:12px 0 4px}
+.product .product-meta,.detail-reviews .review p,.payment-box p{color:var(--muted)}
+.product .primary.added{background:var(--ice);color:var(--dark-ink)}
+.product .price{margin:8px 0 14px}
+.summary h2,.payment-box h1,.cart-body h3,.detail-info .page-title{color:var(--ink)}
+.ice-strip{background:var(--surface);color:var(--ice);border-top:1px solid var(--line)}
+.detail-reviews .review{background:var(--surface);border-color:var(--line)}
+.payment-box input,.filters input,.filters select{background:var(--canvas);color:var(--ink);border:1px solid var(--line);border-radius:4px}
+.payment-box input[aria-invalid="true"]{border-color:var(--danger);outline-color:var(--danger)}
+.field-error{color:var(--danger)}
+#overlay aside{background:var(--surface);color:var(--ink);border-color:var(--line)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:850px){.desktop-nav{display:none}.sports-list{gap:14px}}
+@media(max-width:650px){header{height:62px;padding:0 4%}.brand{font-size:19px}.hero{height:390px;background-position:60% center}.hero-content{margin:0 5%}.section{padding:34px 4% 42px}.section-head{display:block}.sports-list{grid-template-columns:1fr}.sport-row{display:flex;min-height:0}.sport-row:before{height:160px}.row-link{margin:0}.hero:before{background:linear-gradient(90deg,var(--canvas),transparent)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
